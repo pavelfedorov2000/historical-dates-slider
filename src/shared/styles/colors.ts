@@ -1,0 +1,15 @@
+export const COLORS = {
+  background: '#f4f5f9',
+  white: '#fff',
+  text: '#42567a',
+  accent: '#3877ee',
+  iris: '#5d5fef',
+  fuchsia: '#ef5da8',
+  fuchsiaLight: '#f178b6',
+  border: '#c7cdd9',
+  line: 'rgb(66 86 122 / 10%)',
+  circle: 'rgb(66 86 122 / 20%)',
+  outline: 'rgb(66 86 122 / 50%)',
+  point: 'rgb(48 62 88 / 50%)',
+  shadow: 'rgb(56 119 238 / 10%)',
+} as const;
